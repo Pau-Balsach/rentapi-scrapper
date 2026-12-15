@@ -88,7 +88,7 @@ db.user=postgres
 db.password=tu_password
 ```
 
-> ⚠️ Este fichero está en `.gitignore` y **nunca debe subirse al repositorio**.  
+> ⚠️ Este fichero está en `.gitignore` y **nunca debe subirse al repositorio**. ⚠️
 > En GitHub Actions, las credenciales se gestionan como **Secrets**.
 
 ---
